@@ -1,0 +1,7 @@
+{
+  "product": "SG Server 2U",
+  "cpu": "2x",
+  "ram": "256GB",
+  "storage": "8x NVMe",
+  "bmc": "ASPEED plus OpenBMC"
+}
